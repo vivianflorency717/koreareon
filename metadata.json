@@ -1,0 +1,6 @@
+{
+  "name": "Hana Korean",
+  "description": "Interactive Korean language learning app with Hangul, vocabulary courses, listening, speaking, reading practice, quizzes, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
